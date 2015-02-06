@@ -3,3 +3,7 @@ Welcome to the cpalice wiki!
 Our first goal is to modify the AliAnalysisTaskPt.cxx to look at tracks matched to EMCAL and/or TOF in the B-field on data.
 
 Loop over tracks and get the EMCALId and TOFId.  If they are all -1, we have to do the matching ourselves.  If they are not -1, we can loop over the EMCAL and TOF cluster containers to look for the ones with the Id and use those to look at the characteristics of matched clusters and tracks. Try to correlate EMcal energy to TOF Charge(ADC or TOT). Also check the relation between TOT and ADC.
+
+
+2-6-15 
+P&J plan: Look where in the ALICE code base where the track matching is done. [Planning on looking in STEER and PWJE first]-Jake
