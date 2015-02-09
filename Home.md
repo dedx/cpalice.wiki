@@ -7,3 +7,6 @@ Loop over tracks and get the EMCALId and TOFId.  If they are all -1, we have to 
 
 2-6-15 
 P&J plan: Look where in the ALICE code base where the track matching is done. [Planning on looking in STEER and PWJE first]-Jake
+
+2-8-15
+I have yet to find the track matching but I am looking into the AliExternalParams to find out if PropogateTo moves the track position and updates the data. I have a huge hunch that that is what it is. I will look into finding the b-field value for the track. More updates to come soon.
