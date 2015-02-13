@@ -10,3 +10,6 @@ P&J plan: Look where in the ALICE code base where the track matching is done. [P
 
 2-8-15
 I have yet to find the track matching but I am looking into the AliExternalParams to find out if PropogateTo moves the track position and updates the data. I have a huge hunch that that is what it is. I will look into finding the b-field value for the track. More updates to come soon.
+
+2-13-15
+AliEMCALTracker: Look through and understand what it does, Follow the trail to AliEMCALRecoUtils. Try to adapt to TOF Cluster. Google GREP and learn how to search through the entire $ALICE_ROOT$ for things referencing AliEMCALTracker.
