@@ -13,3 +13,6 @@ I have yet to find the track matching but I am looking into the AliExternalParam
 
 2-13-15
 AliEMCALTracker: Look through and understand what it does, Follow the trail to AliEMCALRecoUtils. Try to adapt to TOF Cluster. Google GREP and learn how to search through the entire $ALICE_ROOT$ for things referencing AliEMCALTracker.
+
+2-20-15
+Use AliEMCALTracker PropagateBack to connect EMCAL clusters to the track through their cluster ID. Make sure that we get meaningful values and then see if we can get rid of matched track points. Then we can look at unmatched points and do real stuff.
