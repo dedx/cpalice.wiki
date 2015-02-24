@@ -16,3 +16,7 @@ AliEMCALTracker: Look through and understand what it does, Follow the trail to A
 
 2-20-15
 Use AliEMCALTracker PropagateBack to connect EMCAL clusters to the track through their cluster ID. Make sure that we get meaningful values and then see if we can get rid of matched track points. Then we can look at unmatched points and do real stuff.
+
+2-23-15
+Check out the directory $ALICE_ROOT/EMCAL/macros/trackMatching
+-Pat
