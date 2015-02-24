@@ -20,3 +20,6 @@ Use AliEMCALTracker PropagateBack to connect EMCAL clusters to the track through
 2-23-15
 Check out the directory $ALICE_ROOT/EMCAL/macros/trackMatching
 -Pat
+
+2-23-15
+In above directory, I am confused about the macro, FindMatches.C Take a look and help explain to me how this damn thing works.
