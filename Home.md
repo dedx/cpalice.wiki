@@ -23,3 +23,7 @@ Check out the directory $ALICE_ROOT/EMCAL/macros/trackMatching
 
 2-23-15
 In above directory, I am confused about the macro, FindMatches.C Take a look and help explain to me how this damn thing works.
+
+3-6-15
+I figured out what needed to be changed to get the code to work on dirac.  YAY!  Basically, the AliAnalysisTaskPt.cxx wasn't being compiled properly in the run1.C macro.  I fixed that by changing AliAnalysisTaskPt.cxx+g to AliAnalysisTaskPt.cxx++g.  I also made sure that we initialized all the new histograms in the constructors and played with the includes a little bit to match the new split aliroot and aliphysics.  Try checking it out and running it now.
+-Jennifer
