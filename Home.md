@@ -29,3 +29,6 @@ I figured out what needed to be changed to get the code to work on dirac.  YAY! 
 ln -s $HOME/alice/aliphysics/master/src/PWGUD/macros macros
 You might need to alter yours slightly to get the right path...
 -Jennifer
+
+3-20-15
+From here on out we will be running through the EMCAL tutorial that Dr. Klay sent us and matching all the tracks to the TOF and EMCAL. We then throw out all of the matched tracks and look at the remaining unmatched TOF and EMCAl clusters and try to match those two clusters.
