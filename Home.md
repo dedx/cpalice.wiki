@@ -32,3 +32,6 @@ You might need to alter yours slightly to get the right path...
 
 3-20-15
 From here on out we will be running through the EMCAL tutorial that Dr. Klay sent us and matching all the tracks to the TOF and EMCAL. We then throw out all of the matched tracks and look at the remaining unmatched TOF and EMCAl clusters and try to match those two clusters.
+
+3-23-15
+It would seem that we have hit another snag, in using the tutorial for the EMCAL-Jets, it requires that we run some data massaging stuff, remove known bad data and align misaligned geometries etc. But to do this requires that we have an OCDB which, to my knowledge is something of a record of things like bad cells or a global misalignment for our run. When I run these new macros, I don't think that the OCDBs are in the local folders in my directory for the run that we are testing. Also, I am not sure if you put those folders there, Dr. Klay, or if they magically appeared. At any rate, I am going to pick a dataset that does have an OCDB from nuclear and plop it over to dirac1. Then I will test it and see where we are.
