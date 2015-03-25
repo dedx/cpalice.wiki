@@ -35,3 +35,7 @@ From here on out we will be running through the EMCAL tutorial that Dr. Klay sen
 
 3-23-15
 It would seem that we have hit another snag, in using the tutorial for the EMCAL-Jets, it requires that we run some data massaging stuff, remove known bad data and align misaligned geometries etc. But to do this requires that we have an OCDB which, to my knowledge is something of a record of things like bad cells or a global misalignment for our run. When I run these new macros, I don't think that the OCDBs are in the local folders in my directory for the run that we are testing. Also, I am not sure if you put those folders there, Dr. Klay, or if they magically appeared. At any rate, I am going to pick a dataset that does have an OCDB from nuclear and plop it over to dirac1. Then I will test it and see where we are.
+
+3-24-15
+OKAY! So here is where we are, I think I have figured out 80% of how to do the trackmatching without applying any cuts but still maintaining the ability to do cuts if we so choose. I only need to look into something called AliEmcalParticleMaker that might help make our data more typical so that when we look for help, we aren't doing things completely backwards. I will try to figure it out so that we can discuss it the first meeting.
+-Patrick Steffanic
